@@ -4,5 +4,5 @@ Small public image assets for the [Aura Hex](https://aurahex.blogspot.com/) blog
 
 - `media/covers/` - original Aura Hex title covers (WebP, 1200x675).
 - `media/evidence/` - user-supplied screenshots used as evidence in their original PNG form.
-- `media/real-2026-12-25/` - resized WebP copies of the credited real photos used in Batch 3.
-- `media/batch4/` - resized WebP copies for the next Aura Hex batch.
+- `media/batch3/` - small WebP copies (max 900px, quality 72) of the credited real photos used in Batch 3.
+- `media/batch4/` - small WebP copies (max 900px, quality 72) for the twenty posts in Batch 4.
